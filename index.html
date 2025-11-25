@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="logo.jpg" />
+    <title>Conway's Game of Life</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="logo.jpg"
+            alt="Logo"
+            class="img-fluid"
+            style="max-height: 40px"
+          />
+          <span class="ms-2">Conway's Game of Life</span>
+        </a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8 col-sm-10 col-12">
+          <div class="card m-3">
+            <div class="card-header">Conway's Game of Life</div>
+            <div class="card-body">
+              <div class="ratio ratio-1x1">
+                <div class="card bg-dark p-3">
+                  <div id="game-contents"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="m-3 d-flex justify-content-end">
+              <button id="toggleBtn" class="btn btn-success w-25 me-2">
+                Start
+              </button>
+              <button id="randomBtn" class="btn btn-info w-25 me-2">
+                Randomize
+              </button>
+              <button id="clearBtn" class="btn btn-secondary w-25">
+                Clear
+              </button>
+            </div>
+            <div class="card-footer">
+              <div class="row justify-content-end">
+                <div class="col-auto">Tayte Waterman | 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bootstrap JS (with Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
